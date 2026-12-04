@@ -10,6 +10,7 @@ English · Deutsch · ไทย
 
 - [flood2026](https://github.com/bejranonda/flood2026): water levels from 1,000+ canal and river gauges in Thailand, with backtested 12 to 48 h forecasts
 - [disaster-now](https://github.com/bejranonda/disaster-now): every natural hazard at a point in Thailand, now and 3 days ahead
+- [Hazard-huntz](https://github.com/bejranonda/Hazard-huntz): Baan Rod Mai?, a 60-second flood-safety game for phones, in Thai
 - [Emergency-Flood-Prediction](https://github.com/bejranonda/Emergency-Flood-Prediction): community flood forecasts I ran during the 2011 Bangkok flood
 - [climate-prediction-model](https://github.com/bejranonda/climate-prediction-model): prediction and downscaling methods for climate and water (2009 to 2014)
 - [coupling-model-SWAT-MODFLOW](https://github.com/bejranonda/coupling-model-SWAT-MODFLOW): surface and groundwater model coupling from my master's thesis
@@ -24,6 +25,13 @@ English · Deutsch · ไทย
 - [LLM-Autonomous-Agent-Plugin-for-Claude](https://github.com/bejranonda/LLM-Autonomous-Agent-Plugin-for-Claude): agents, skills and commands for Claude Code
 - [ExternalBrain](https://github.com/bejranonda/ExternalBrain): self-hosted memory shared across AI coding tools, via MCP
 - [openclaw-eval](https://github.com/bejranonda/openclaw-eval): benchmark of free OpenRouter models for coding and Thai
+
+### Thai politics, just for fun
+
+Small apps around Thai politics. The live versions run on [autobahn.bot](https://autobahn.bot).
+
+- [ThaiSim2026](https://github.com/bejranonda/ThaiSim2026): Sim-Thailand 2569, pick policies for the 2026 Thai election and see which party matches you
+- [FindYourShade](https://github.com/bejranonda/FindYourShade): a light-hearted quiz that matches you to one of 13 Thai political shades
 
 ### ART.gineering: art and technology
 
