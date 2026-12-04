@@ -26,7 +26,7 @@ English · Deutsch · ไทย
 - [ExternalBrain](https://github.com/bejranonda/ExternalBrain): self-hosted memory shared across AI coding tools, via MCP
 - [openclaw-eval](https://github.com/bejranonda/openclaw-eval): benchmark of free OpenRouter models for coding and Thai
 
-### Thai politics, just for fun
+### Thai politics
 
 Small apps around Thai politics. The live versions run on [autobahn.bot](https://autobahn.bot).
 
