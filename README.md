@@ -1,6 +1,6 @@
 ## Hi, I'm Werapol
 
-Water engineer by training. I've spent 20 years moving between hydrology, IoT and energy systems, co-founded HydroNeo, led development at WeNext, and these days I'm deep into AI tooling. My day job is connectivity and system architecture.
+Water engineer by training. I've spent 20 years moving between hydrology, IoT and energy systems, co-founded one startup and led development at another, and these days I'm deep into AI tooling. My day job is connectivity and system architecture.
 
 This account is for side projects. Some of them are tools, and some are the tech behind art installations I build with artists.
 
